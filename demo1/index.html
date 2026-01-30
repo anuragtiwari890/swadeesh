@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swadesh Housing Projects LLP - Corporate Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-blue: #1e3a5f;
+            --secondary-blue: #2c5282;
+            --accent-gold: #d4af37;
+            --accent-teal: #2d7d7d;
+            --light-bg: #f8f9fa;
+            --text-dark: #1a202c;
+            --text-light: #4a5568;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+        }
+        
+        h1, h2, h3, .heading-serif {
+            font-family: 'Playfair Display', serif;
+        }
+        
+        .bg-primary { background-color: var(--primary-blue); }
+        .bg-secondary { background-color: var(--secondary-blue); }
+        .bg-accent { background-color: var(--accent-gold); }
+        .text-primary { color: var(--primary-blue); }
+        .text-accent { color: var(--accent-gold); }
+        .border-accent { border-color: var(--accent-gold); }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, var(--primary-blue) 0%, var(--secondary-blue) 100%);
+        }
+        
+        .section-divider {
+            height: 2px;
+            background: linear-gradient(90deg, transparent, var(--accent-gold), transparent);
+            margin: 4rem 0;
+        }
+        
+        .card-hover {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        
+        .project-card {
+            background: linear-gradient(135deg, #ffffff 0%, #f8f9fa 100%);
+            border-left: 4px solid var(--accent-gold);
+        }
+        
+        .value-card {
+            border-top: 3px solid var(--accent-gold);
+        }
+        
+        .image-placeholder {
+            background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e0 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #718096;
+            font-size: 0.875rem;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .image-placeholder::before {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%239C92AC' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            opacity: 0.3;
+        }
+        
+        .hero-image-overlay {
+            background: linear-gradient(135deg, rgba(30, 58, 95, 0.85) 0%, rgba(44, 82, 130, 0.85) 100%);
+        }
+        
+        .profile-image {
+            object-fit: cover;
+            border: 3px solid var(--accent-gold);
+        }
+        
+        .project-image {
+            object-fit: cover;
+            transition: transform 0.3s ease;
+        }
+        
+        .project-card:hover .project-image {
+            transform: scale(1.05);
+        }
+        
+        @media (max-width: 768px) {
+            .section-divider {
+                margin: 2rem 0;
+            }
+        }
+    </style>
+</head>
+<body class="bg-white">
+    <!-- Header -->
+    <header class="bg-primary text-white shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div>
+                    <h1 class="text-2xl md:text-3xl font-bold heading-serif">SWADESH</h1>
+                    <p class="text-sm md:text-base text-gray-300">Housing Projects LLP</p>
+                </div>
+                <div class="text-right">
+                    <p class="text-xs md:text-sm text-gray-300">Private & Confidential</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative text-white py-16 md:py-24 overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=1920&q=80" 
+                 alt="Modern building architecture" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-image-overlay"></div>
+        </div>
+        <div class="container mx-auto px-4 text-center relative z-10">
+            <h2 class="text-4xl md:text-6xl font-bold heading-serif mb-4">Swadesh Housing Projects LLP</h2>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8">Corporate Profile</p>
+            <p class="text-lg md:text-xl max-w-3xl mx-auto text-gray-100">
+                A Legacy of Excellence Spanning Two Decades in Real Estate Development
+            </p>
+        </div>
+    </section>
+
+    <!-- About Us Section -->
+    <section class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 gap-8 items-center mb-12">
+                    <div>
+                        <img src="https://images.unsplash.com/photo-1564013799919-ab600027ffc6?w=800&q=80" 
+                             alt="Modern residential building" 
+                             class="w-full h-64 md:h-80 object-cover rounded-lg shadow-lg">
+                    </div>
+                    <div class="text-center md:text-left">
+                        <h2 class="text-3xl md:text-4xl font-bold heading-serif text-primary mb-6">About Us</h2>
+                        <p class="text-lg text-text-light leading-relaxed">
+                            Swadesh Housing Projects has been at the forefront of real estate for over 20 years, 
+                            delivering landmark projects across residential and commercial sectors. Renowned for 
+                            benchmark quality, innovation, and customer-centric solutions, we have successfully 
+                            completed and are developing numerous prestigious projects in Nalasopara and surrounding regions.
+                        </p>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto mt-12">
+                    <div class="bg-light-bg p-8 rounded-lg">
+                        <div class="w-16 h-16 bg-accent rounded-lg mb-4 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold heading-serif text-primary mb-4">Vision</h3>
+                        <p class="text-text-light leading-relaxed">
+                            Towards a future of sustainable living. Our vision is to build revolutionary, 
+                            sustainable spaces that enhance the quality of life while adhering to global standards. 
+                            We aim to deliver projects that leave a lasting impact on society and the ecosystem.
+                        </p>
+                    </div>
+                    <div class="bg-light-bg p-8 rounded-lg">
+                        <div class="w-16 h-16 bg-accent rounded-lg mb-4 flex items-center justify-center">
+                            <svg class="w-8 h-8 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"></path>
+                            </svg>
+                        </div>
+                        <h3 class="text-2xl font-bold heading-serif text-primary mb-4">Our Approach</h3>
+                        <p class="text-text-light leading-relaxed">
+                            Building Beyond Structures. Swadesh Housing Projects LLP approaches each project 
+                            with a commitment to excellence, innovation, and sustainability. By integrating 
+                            modern design, robust engineering, and customer-centric solutions, we ensure 
+                            every project delivers enduring value.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Core Values Section -->
+    <section class="py-16 md:py-20 bg-light-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold heading-serif text-primary text-center mb-12">
+                Core Values: The Pillars of Our Success
+            </h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <div class="bg-white p-6 rounded-lg shadow-md value-card">
+                    <h3 class="text-xl font-bold text-primary mb-3">Quality</h3>
+                    <p class="text-text-light">Delivering benchmark projects with superior materials and craftsmanship</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md value-card">
+                    <h3 class="text-xl font-bold text-primary mb-3">Customer Centricity</h3>
+                    <p class="text-text-light">Designing spaces tailored to meet evolving customer needs</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md value-card">
+                    <h3 class="text-xl font-bold text-primary mb-3">Integrity & Transparency</h3>
+                    <p class="text-text-light">Building trust through honesty and clear communication</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md value-card">
+                    <h3 class="text-xl font-bold text-primary mb-3">Innovation</h3>
+                    <p class="text-text-light">Embracing modern trends and technologies to stay ahead</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md value-card">
+                    <h3 class="text-xl font-bold text-primary mb-3">Sustainability</h3>
+                    <p class="text-text-light">Creating eco-friendly developments that respect the environment</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Leadership Team Section -->
+    <section class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold heading-serif text-primary text-center mb-4">
+                Our Dynamic Leadership Team
+            </h2>
+            <p class="text-center text-text-light mb-12 text-lg">
+                Visionaries Shaping the Future of Real Estate
+            </p>
+            
+            <div class="max-w-4xl mx-auto mb-12">
+                <p class="text-text-light text-center leading-relaxed">
+                    Under the astute leadership of Mr. Manoj Chaturvedi and Mr. Pradeep Chaturvedi, 
+                    Swadesh Housing Projects LLP has earned a reputation for delivering projects that 
+                    resonate with modern aesthetics, functional design, and exceptional customer satisfaction.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Manoj Chaturvedi -->
+                <div class="bg-light-bg p-6 rounded-lg shadow-md card-hover">
+                    <h3 class="text-xl font-bold text-primary text-center mb-2">Advocate Manoj Chaturvedi</h3>
+                    <ul class="text-sm text-text-light space-y-1">
+                        <li>• Legal Advisor | Sanskruti Builders and Developers</li>
+                        <li>• Chairman | Two Spinning Manufacturing Factories</li>
+                        <li>• Board Trustee | Sanskruti International School</li>
+                    </ul>
+                    <p class="text-sm text-text-light mt-4">
+                        Advocate Manoj Chaturvedi has been an integral part of Swadesh Housing since inception, 
+                        serving as the company's trusted legal advisor.
+                    </p>
+                </div>
+
+                <!-- Dr. Shivshyam Tiwari -->
+                <div class="bg-light-bg p-6 rounded-lg shadow-md card-hover">
+                    <h3 class="text-xl font-bold text-primary text-center mb-2">Dr. Shivshyam Tiwari</h3>
+                    <ul class="text-sm text-text-light space-y-1">
+                        <li>• Partner | Saket Venture</li>
+                        <li>• Kamdhenu Developers</li>
+                    </ul>
+                    <p class="text-sm text-text-light mt-4">
+                        Dr. Shivshyam Tiwari is a dynamic leader in real estate with decades of experience 
+                        and a strong track record of delivering innovative, transformative projects.
+                    </p>
+                </div>
+
+                <!-- Nalin Upadhyay -->
+                <div class="bg-light-bg p-6 rounded-lg shadow-md card-hover">
+                    <h3 class="text-xl font-bold text-primary text-center mb-2">Nalin Upadhyay</h3>
+                    <ul class="text-sm text-text-light space-y-1">
+                        <li>• Founder & Director | Nalin Motors</li>
+                        <li>• Director | Imprint Estates Pvt Ltd</li>
+                    </ul>
+                    <p class="text-sm text-text-light mt-4">
+                        With over 35 years of remarkable experience in the automobile industry, 
+                        Mr. Nalin Upadhyay stands as a stalwart entrepreneur and visionary leader.
+                    </p>
+                </div>
+
+                <!-- Manvendra Tiwari -->
+                <div class="bg-light-bg p-6 rounded-lg shadow-md card-hover md:col-span-2 lg:col-span-1">
+                    <h3 class="text-xl font-bold text-primary text-center mb-2">Mr. Manvendra Tiwari</h3>
+                    <p class="text-sm text-text-light mb-2 text-center font-semibold">Director</p>
+                    <ul class="text-sm text-text-light space-y-1">
+                        <li>• Navkarmik Landspaces LLP</li>
+                        <li>• Veer Global Infra Ltd.</li>
+                    </ul>
+                    <p class="text-sm text-text-light mt-4">
+                        Mr. Manvendra Tiwari brings over 15 years of industry experience, backed by a strong 
+                        academic foundation with both a Bachelor's & Master's degree in Management Studies.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Ongoing Projects Section -->
+    <section class="py-16 md:py-20 bg-light-bg">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold heading-serif text-primary text-center mb-4">
+                Our Ongoing Projects
+            </h2>
+            <p class="text-center text-text-light mb-12 text-lg">
+                Crafting Tomorrow's Living Spaces Today
+            </p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                <div class="project-card p-0 rounded-lg shadow-md card-hover overflow-hidden">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" 
+                             alt="Vivan Homes" 
+                             class="w-full h-full project-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Vivan Homes</h3>
+                        <p class="text-text-light text-sm">Imprint Estates Pvt. Ltd at Andheri West</p>
+                    </div>
+                </div>
+                <div class="project-card p-0 rounded-lg shadow-md card-hover overflow-hidden">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" 
+                             alt="Sanskriti Pinnacle" 
+                             class="w-full h-full project-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Sanskriti Pinnacle</h3>
+                        <p class="text-text-light text-sm">A project that redefines modern living with state-of-the-art amenities and thoughtful layouts.</p>
+                    </div>
+                </div>
+                <div class="project-card p-0 rounded-lg shadow-md card-hover overflow-hidden">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80" 
+                             alt="Sanskriti Sapphire" 
+                             class="w-full h-full project-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Sanskriti Sapphire</h3>
+                        <p class="text-text-light text-sm">A testament to elegant design and functionality, offering homes tailored to contemporary lifestyles.</p>
+                    </div>
+                </div>
+                <div class="project-card p-0 rounded-lg shadow-md card-hover overflow-hidden">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?w=600&q=80" 
+                             alt="Sanskriti Paradise" 
+                             class="w-full h-full project-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Sanskriti Paradise</h3>
+                        <p class="text-text-light text-sm">Crafted to provide a serene yet connected living experience, this development is a sanctuary for urban residents.</p>
+                    </div>
+                </div>
+                <div class="project-card p-0 rounded-lg shadow-md card-hover overflow-hidden">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" 
+                             alt="Sanskriti Rose" 
+                             class="w-full h-full project-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Sanskriti Rose</h3>
+                        <p class="text-text-light text-sm">Combining sophisticated design with a touch of nature, it promises a vibrant and rejuvenating lifestyle.</p>
+                    </div>
+                </div>
+                <div class="project-card p-0 rounded-lg shadow-md card-hover overflow-hidden">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600&q=80" 
+                             alt="Sanskriti Emerald" 
+                             class="w-full h-full project-image">
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-primary mb-2">Sanskriti Emerald</h3>
+                        <p class="text-text-light text-sm">A symbol of luxurious living, this project encapsulates the perfect balance of aesthetics and utility.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Completed Projects Section -->
+    <section class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold heading-serif text-primary text-center mb-4">
+                Our Landmark Projects
+            </h2>
+            <p class="text-center text-text-light mb-12 text-lg">
+                Setting Standards of Excellence in Real Estate
+            </p>
+            
+            <div class="max-w-4xl mx-auto mb-12">
+                <p class="text-text-light text-center leading-relaxed mb-8">
+                    Among Swadesh's completed ventures, Sanskriti Solitaire stands out as an icon of excellence, 
+                    reflecting the company's ethos of creating spaces that harmonize luxury, comfort, and practicality.
+                </p>
+            </div>
+
+            <!-- Showcase Image for Completed Projects -->
+            <div class="max-w-5xl mx-auto mb-12">
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" 
+                             alt="Completed residential project" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=600&q=80" 
+                             alt="Modern apartment building" 
+                             class="w-full h-full object-cover">
+                    </div>
+                    <div class="h-64 rounded-lg overflow-hidden shadow-lg">
+                        <img src="https://images.unsplash.com/photo-1600607687644-c7171b42498b?w=600&q=80" 
+                             alt="Luxury residential complex" 
+                             class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-5xl mx-auto">
+                <h3 class="text-2xl font-bold text-primary mb-6 text-center">Completed Projects</h3>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-light-bg p-6 rounded-lg">
+                        <h4 class="font-bold text-primary mb-4">Nallasopara (East)</h4>
+                        <ul class="space-y-2 text-text-light">
+                            <li>• Sanskruti Sapphire</li>
+                            <li>• Sanskruti Solitaire</li>
+                            <li>• Sanskruti Rose</li>
+                            <li>• Sanskruti Emerald</li>
+                            <li>• Sanskruti Paradise</li>
+                            <li>• Commercial Maruti Showroom</li>
+                        </ul>
+                    </div>
+                    <div class="bg-light-bg p-6 rounded-lg">
+                        <h4 class="font-bold text-primary mb-4">Other Locations</h4>
+                        <ul class="space-y-2 text-text-light">
+                            <li>• Nallasopara (West) - Sanskruti Pinnacle, Satyam Tower</li>
+                            <li>• Andheri (East) - Tiwari Estate</li>
+                            <li>• Andheri (West) - Vivan Homes</li>
+                            <li>• Malad (West) - Shiv Sneh</li>
+                            <li>• Vasai (East) - Veer One, Ayodhya Nagari</li>
+                            <li>• Vasai East - Serenity Heights</li>
+                            <li>• Nashik - Leash Residency, Chamunda Classic</li>
+                            <li>• Bhayandar - Salaasar Aangan</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="max-w-4xl mx-auto mt-12 bg-accent bg-opacity-10 p-8 rounded-lg text-center">
+                <p class="text-lg text-primary font-semibold">
+                    Over the years, Swadesh Housing Projects LLP has delivered more than 
+                    <span class="text-accent text-2xl font-bold">5,00,000+ sq.ft</span> 
+                    of projects that blend quality construction with timeless design.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Expertise Section -->
+    <section class="py-16 md:py-20 bg-light-bg">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold heading-serif text-primary mb-6">Expertise</h2>
+                    <p class="text-xl text-text-light mb-8">
+                        Delivering Excellence Across Residential, Commercial, and Redevelopment Projects
+                    </p>
+                    <p class="text-lg text-text-light leading-relaxed max-w-3xl mx-auto">
+                        With a proven track record of excellence, Swadesh Housing Projects LLP is poised for 
+                        significant growth, with over <strong class="text-primary">1 million sq. ft.</strong> of 
+                        developments planned in the coming years. Our specialization spans residential, commercial, 
+                        and redevelopment projects, tailored to meet modern urban needs.
+                    </p>
+                </div>
+                
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white rounded-lg overflow-hidden shadow-md">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" 
+                                 alt="Residential Projects" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary mb-2">Residential</h3>
+                            <p class="text-text-light text-sm">Luxury homes and apartments designed for modern living</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg overflow-hidden shadow-md">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" 
+                                 alt="Commercial Projects" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary mb-2">Commercial</h3>
+                            <p class="text-text-light text-sm">State-of-the-art commercial spaces and showrooms</p>
+                        </div>
+                    </div>
+                    <div class="bg-white rounded-lg overflow-hidden shadow-md">
+                        <div class="h-48 overflow-hidden">
+                            <img src="https://images.unsplash.com/photo-1582407947304-fd86f028f716?w=600&q=80" 
+                                 alt="Redevelopment Projects" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold text-primary mb-2">Redevelopment</h3>
+                            <p class="text-text-light text-sm">Transforming existing properties into modern spaces</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- Sister Companies Section -->
+    <section class="py-16 md:py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold heading-serif text-primary text-center mb-4">
+                Our Network of Sister Companies
+            </h2>
+            <p class="text-center text-text-light mb-12 text-lg italic">
+                United by Vision, Driven by Innovation
+            </p>
+            
+            <div class="max-w-4xl mx-auto">
+                <p class="text-text-light text-center mb-8 leading-relaxed">
+                    At Swadesh Housing Projects LLP, we're proud to be part of a larger family of businesses. 
+                    Our sister companies complement our strengths, allowing us to offer a more comprehensive 
+                    range of solutions and reach new horizons.
+                </p>
+                
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="bg-light-bg p-6 rounded-lg border-l-4 border-accent">
+                        <h3 class="text-xl font-bold text-primary mb-2">Sanskruti Builder & Developer</h3>
+                        <p class="text-text-light text-sm">NAREDCO member</p>
+                    </div>
+                    <div class="bg-light-bg p-6 rounded-lg border-l-4 border-accent">
+                        <h3 class="text-xl font-bold text-primary mb-2">Veer Global Infraconstruction</h3>
+                        <p class="text-text-light text-sm">BSE Listed</p>
+                    </div>
+                    <div class="bg-light-bg p-6 rounded-lg border-l-4 border-accent">
+                        <h3 class="text-xl font-bold text-primary mb-2">Navkarmik Landspaces LLP</h3>
+                    </div>
+                    <div class="bg-light-bg p-6 rounded-lg border-l-4 border-accent">
+                        <h3 class="text-xl font-bold text-primary mb-2">Imprint Estate Pvt. Ltd.</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="section-divider"></div>
+
+    <!-- CTA Section -->
+    <section class="py-16 md:py-20 hero-gradient text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold heading-serif mb-6">
+                Partner with us to build your dream spaces.
+            </h2>
+            <p class="text-xl md:text-2xl text-gray-200 mb-8">
+                Experience the Swadesh Housing difference.
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-8">
+                    <h3 class="text-2xl font-bold heading-serif mb-4">SWADESH</h3>
+                    <p class="text-lg text-gray-300 mb-2">Housing Projects LLP</p>
+                </div>
+                
+                <div class="border-t border-gray-600 pt-8">
+                    <div class="grid md:grid-cols-2 gap-8 items-center">
+                        <div>
+                            <h4 class="font-bold mb-4 text-center md:text-left">Office Address</h4>
+                            <p class="text-center md:text-left text-gray-300 leading-relaxed">
+                                Block - A, A/4/5, Hari Shankar Joshi Road,<br>
+                                Opp. Netaji Subhash Chandra Bose Maidan,<br>
+                                Maratha colony, Dahisar East,<br>
+                                Mumbai - 400068
+                            </p>
+                        </div>
+                        <div class="h-48 md:h-64 rounded-lg overflow-hidden shadow-lg">
+                            <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=800&q=80" 
+                                 alt="Office Building" 
+                                 class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 text-center text-sm text-gray-400">
+                    <p>&copy; 2024 Swadesh Housing Projects LLP. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+

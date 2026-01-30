@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swadesh Housing Projects LLP | Building Sustainable Spaces</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            blue: '#0F4C81',  /* Extracted Deep Blue from PDF headers */
+                            gold: '#F59E0B',  /* Extracted Gold/Orange from Logo */
+                            light: '#F3F4F6',
+                            dark: '#1F2937'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Poppins', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background-color: #0F4C81;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-700 antialiased">
+
+    <nav class="bg-white shadow-md fixed w-full z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center gap-2">
+                        <div class="h-10 w-10 bg-brand-gold rounded-full flex items-center justify-center text-white">
+                            <i data-lucide="building-2"></i>
+                        </div>
+                        <div>
+                            <span class="block text-2xl font-bold text-brand-blue leading-none">SWADESH</span>
+                            <span class="block text-xs font-medium text-gray-500 tracking-wider">HOUSING PROJECTS LLP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-brand-blue font-medium transition">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-brand-blue font-medium transition">About Us</a>
+                    <a href="#projects" class="text-gray-600 hover:text-brand-blue font-medium transition">Projects</a>
+                    <a href="#leadership" class="text-gray-600 hover:text-brand-blue font-medium transition">Leadership</a>
+                    <a href="#contact" class="bg-brand-blue text-white px-5 py-2 rounded-full font-medium hover:bg-blue-800 transition">Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="hero-pattern pt-32 pb-20 lg:pt-48 lg:pb-32 text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="lg:w-2/3">
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    Crafting Tomorrow's <br> <span class="text-brand-gold">Living Spaces Today</span>
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-200 mb-8 font-light">
+                    Over 20 years of excellence. 1 Million+ Sq. Ft. of planned development. A legacy of trust and innovation in Mumbai & Nalasopara.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#projects" class="bg-brand-gold text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-yellow-600 transition text-center shadow-lg">
+                        View Projects
+                    </a>
+                    <a href="#contact" class="border-2 border-white text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-white hover:text-brand-blue transition text-center">
+                        Get in Touch
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="absolute -right-20 -bottom-40 w-96 h-96 bg-brand-gold opacity-10 rounded-full blur-3xl"></div>
+    </section>
+
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-brand-blue text-sm font-bold tracking-widest uppercase mb-2">Corporate Profile</h2>
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">A Legacy of Excellence Spanning Two Decades</h3>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="bg-gray-100 p-8 rounded-2xl shadow-inner relative">
+                    <div class="w-full h-64 bg-gray-300 rounded-xl flex items-center justify-center text-gray-500 mb-6">
+                        <span class="flex flex-col items-center"><i data-lucide="image" class="w-12 h-12 mb-2"></i>Insert 'Construction Site' Image</span>
+                    </div>
+                    <p class="text-gray-600 italic">
+                        "Our vision is to build revolutionary, sustainable spaces that enhance the quality of life while adhering to global standards."
+                    </p>
+                </div>
+                <div>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Swadesh Housing Projects LLP has been at the forefront of real estate for over 20 years. Renowned for benchmark quality, innovation, and customer-centric solutions, we have successfully completed and are developing numerous prestigious projects in Nalasopara and surrounding regions.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="border-l-4 border-brand-blue pl-4">
+                            <h4 class="font-bold text-xl text-gray-900">20+ Years</h4>
+                            <p class="text-sm text-gray-500">Industry Experience</p>
+                        </div>
+                        <div class="border-l-4 border-brand-gold pl-4">
+                            <h4 class="font-bold text-xl text-gray-900">1M+ Sq. Ft.</h4>
+                            <p class="text-sm text-gray-500">Planned Development</p>
+                        </div>
+                    </div>
+                    
+                    <h4 class="font-bold text-lg text-gray-900 mt-8 mb-4">Core Values</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-brand-gold w-5 h-5"></i> Customer Centricity</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-brand-gold w-5 h-5"></i> Quality & Craftsmanship</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-brand-gold w-5 h-5"></i> Integrity & Transparency</li>
+                        <li class="flex items-center gap-3"><i data-lucide="check-circle" class="text-brand-gold w-5 h-5"></i> Sustainability</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="leadership" class="py-20 bg-brand-light">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">Our Dynamic Leadership Team</h3>
+                <p class="text-gray-600 mt-4 max-w-2xl mx-auto">Visionaries shaping the future of real estate with deep industry insight and a forward-thinking approach.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
+                    <div class="w-24 h-24 bg-brand-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">MC</div>
+                    <h4 class="text-xl font-bold text-center text-gray-900">Adv. Manoj Chaturvedi</h4>
+                    <p class="text-brand-gold text-sm font-semibold text-center mb-4">Chairman & Legal Advisor</p>
+                    <p class="text-gray-500 text-sm text-center">Chairman of two spinning factories and Board Trustee at Sanskruti International School.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
+                    <div class="w-24 h-24 bg-brand-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">ST</div>
+                    <h4 class="text-xl font-bold text-center text-gray-900">Dr. Shivshyam Tiwari</h4>
+                    <p class="text-brand-gold text-sm font-semibold text-center mb-4">Partner</p>
+                    <p class="text-gray-500 text-sm text-center">A dynamic leader with a strong track record of delivering innovative, transformative projects.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
+                    <div class="w-24 h-24 bg-brand-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">NU</div>
+                    <h4 class="text-xl font-bold text-center text-gray-900">Mr. Nalin Upadhyay</h4>
+                    <p class="text-brand-gold text-sm font-semibold text-center mb-4">Director</p>
+                    <p class="text-gray-500 text-sm text-center">Founder of Nalin Motors with 35+ years experience. 15+ years shaping Mumbai real estate.</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-1">
+                    <div class="w-24 h-24 bg-brand-blue rounded-full mx-auto mb-4 flex items-center justify-center text-white text-2xl font-bold">MT</div>
+                    <h4 class="text-xl font-bold text-center text-gray-900">Mr. Manvendra Tiwari</h4>
+                    <p class="text-brand-gold text-sm font-semibold text-center mb-4">Director</p>
+                    <p class="text-gray-500 text-sm text-center">MBA with 15+ years experience. Expert in strategic and operational execution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h3 class="text-3xl md:text-4xl font-bold text-gray-900">Our Landmark Projects</h3>
+                <div class="w-24 h-1 bg-brand-gold mx-auto mt-4"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+                    <div class="h-64 bg-gray-800 w-full object-cover transition transform group-hover:scale-110 opacity-90 flex items-center justify-center text-white">
+                         <span class="flex flex-col items-center"><i data-lucide="building" class="mb-2"></i>Image: Sanskruti Pinnacle</span>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <span class="bg-brand-gold text-white text-xs px-2 py-1 rounded mb-2 inline-block">Ongoing</span>
+                        <h4 class="text-xl font-bold text-white">Sanskruti Pinnacle</h4>
+                        <p class="text-gray-300 text-sm mt-1">Nallasopara (West)</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+                    <div class="h-64 bg-gray-700 w-full object-cover transition transform group-hover:scale-110 opacity-90 flex items-center justify-center text-white">
+                        <span class="flex flex-col items-center"><i data-lucide="home" class="mb-2"></i>Image: Vivan Homes</span>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <span class="bg-brand-gold text-white text-xs px-2 py-1 rounded mb-2 inline-block">Ongoing</span>
+                        <h4 class="text-xl font-bold text-white">Vivan Homes</h4>
+                        <p class="text-gray-300 text-sm mt-1">Andheri (West)</p>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+                    <div class="h-64 bg-gray-600 w-full object-cover transition transform group-hover:scale-110 opacity-90 flex items-center justify-center text-white">
+                        <span class="flex flex-col items-center"><i data-lucide="building-2" class="mb-2"></i>Image: Sanskruti Emerald</span>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <span class="bg-brand-gold text-white text-xs px-2 py-1 rounded mb-2 inline-block">Ongoing</span>
+                        <h4 class="text-xl font-bold text-white">Sanskruti Emerald</h4>
+                        <p class="text-gray-300 text-sm mt-1">Nallasopara (East)</p>
+                    </div>
+                </div>
+
+                 <div class="group relative overflow-hidden rounded-xl shadow-lg cursor-pointer">
+                    <div class="h-64 bg-gray-500 w-full object-cover transition transform group-hover:scale-110 opacity-90 flex items-center justify-center text-white">
+                        <span class="flex flex-col items-center"><i data-lucide="check-square" class="mb-2"></i>Image: Sanskruti Solitaire</span>
+                    </div>
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-transparent to-transparent opacity-90"></div>
+                    <div class="absolute bottom-0 left-0 p-6">
+                        <span class="bg-green-600 text-white text-xs px-2 py-1 rounded mb-2 inline-block">Completed</span>
+                        <h4 class="text-xl font-bold text-white">Sanskruti Solitaire</h4>
+                        <p class="text-gray-300 text-sm mt-1">Nallasopara (East)</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <p class="text-gray-600 mb-4">Other notable projects: Sanskruti Paradise, Sanskruti Rose, Ayodhya Nagari, Shiv Sneh.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-12 bg-gray-50 border-t">
+        <div class="max-w-7xl mx-auto px-4 text-center">
+            <h4 class="text-gray-500 uppercase tracking-widest text-sm font-semibold mb-8">Our Collaborative Ventures</h4>
+            <div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+                <span class="text-xl font-bold text-gray-800">Sanskruti Builders</span>
+                <span class="text-xl font-bold text-gray-800">Veer Global Infra</span>
+                <span class="text-xl font-bold text-gray-800">Navkarmik Landscapes</span>
+                <span class="text-xl font-bold text-gray-800">Imprint Estates</span>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-brand-blue text-white pt-20 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 mb-16">
+                <div>
+                    <h3 class="text-3xl font-bold mb-6">Partner with us to build <br> <span class="text-brand-gold">your dream spaces.</span></h3>
+                    <p class="text-blue-200 mb-8">Experience the Swadesh Housing difference. Contact us today for inquiries about our ongoing residential and commercial projects.</p>
+                </div>
+                <div class="bg-white bg-opacity-10 p-8 rounded-2xl backdrop-blur-sm">
+                    <div class="flex items-start gap-4 mb-6">
+                        <div class="bg-brand-gold p-3 rounded-full shrink-0">
+                            <i data-lucide="map-pin" class="text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-lg mb-1">Corporate Office</h5>
+                            <p class="text-blue-100 text-sm leading-relaxed">
+                                Block - A, A/4/5. Hari Shankar Joshi Road,<br>
+                                Opp. Netaji Subhash Chandra Bose Maidan,<br>
+                                Maratha Colony, Dahisar East, Mumbai - 400068
+                            </p>
+                        </div>
+                    </div>
+                    </div>
+            </div>
+            
+            <div class="border-t border-blue-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-blue-300 text-sm">© 2026 Swadesh Housing Projects LLP. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-blue-300 hover:text-white transition"><i data-lucide="facebook"></i></a>
+                    <a href="#" class="text-blue-300 hover:text-white transition"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="text-blue-300 hover:text-white transition"><i data-lucide="linkedin"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+</html>
