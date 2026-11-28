@@ -1,806 +1,113 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Swadesh Housing Projects LLP - With over 20+ years of legacy, we deliver benchmark quality, innovation, and premium real estate across Mumbai, Andheri, Malad, Vasai, and Nallasopara.">
-    <title>Swadesh Housing Projects | Premium Real Estate in Mumbai & Vasai</title>
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <style>
-        /* CSS Variables for Luxurious Palette */
-        :root {
-            --primary-navy: #0F1C2E;
-            --secondary-gold: #C5A059;
-            --gold-hover: #DFB96E;
-            --white: #FFFFFF;
-            --light-gray: #F8F9FA;
-            --medium-gray: #E0E0E0;
-            --text-dark: #333333;
-            --text-light: #666666;
-            --transition: all 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
-        }
+    <title>Swadesh Housing | An Icon in the Making — Launching Soon</title>
 
-        /* Reset & Base Styles */
-        * {
+    <!-- SEO & Social Meta Tags -->
+    <meta name="description"
+        content="Swadesh Housing - An Icon in the Making. Our new website is under development. Prepare to experience a new standard of architectural excellence.">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph / Facebook / WhatsApp -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Swadesh Housing | An Icon in the Making — Launching Soon">
+    <meta property="og:description"
+        content="Our new website is under development. Prepare to experience a new standard of architectural excellence.">
+    <meta property="og:image" content="assests/images/underdev-1.png">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Swadesh Housing | An Icon in the Making — Launching Soon">
+    <meta name="twitter:description"
+        content="Our new website is under development. Prepare to experience a new standard of architectural excellence.">
+    <meta name="twitter:image" content="assests/images/underdev-1.png">
+
+    <style>
+        *,
+        *::before,
+        *::after {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
-            box-sizing: border-box;
         }
 
-        html {
-            scroll-behavior: smooth;
-        }
-
+        html,
         body {
-            font-family: 'Montserrat', sans-serif;
-            color: var(--text-dark);
-            background-color: var(--light-gray);
-            line-height: 1.6;
-            overflow-x: hidden;
-        }
-
-        h1, h2, h3, h4, .brand-logo {
-            font-family: 'Playfair Display', serif;
-        }
-
-        a {
-            text-decoration: none;
-            color: inherit;
-        }
-
-        ul {
-            list-style: none;
-        }
-
-        /* Animations */
-        .reveal {
-            opacity: 0;
-            transform: translateY(40px);
-            transition: all 0.8s ease-out;
-        }
-
-        .reveal.active {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
-        @keyframes fadeInDown {
-            from { opacity: 0; transform: translateY(-20px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        /* Container */
-        .container {
-            width: 90%;
-            max-width: 1250px;
-            margin: 0 auto;
-            padding: 5rem 0;
-        }
-
-        /* Header & Navigation */
-        header {
-            background-color: var(--primary-navy);
-            color: var(--white);
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.15);
-            animation: fadeInDown 0.8s ease;
-        }
-
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1.2rem 5%;
-            max-width: 1400px;
-            margin: 0 auto;
-        }
-
-        .brand-logo {
-            font-size: 1.6rem;
-            font-weight: 700;
-            color: var(--secondary-gold);
-            letter-spacing: 1px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .brand-logo span {
-            color: var(--white);
-        }
-
-        .nav-links {
-            display: flex;
-            gap: 2rem;
-            align-items: center;
-        }
-
-        .nav-links a {
-            font-weight: 500;
-            text-transform: uppercase;
-            font-size: 0.85rem;
-            letter-spacing: 1px;
-            transition: var(--transition);
-        }
-
-        .nav-links a:hover {
-            color: var(--secondary-gold);
-        }
-
-        /* Hero Section (Split Layout) */
-        #hero {
-            background: linear-gradient(rgba(15, 28, 46, 0.85), rgba(15, 28, 46, 0.85)), url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80') center/cover fixed;
-            min-height: 90vh;
-            display: flex;
-            align-items: center;
-            padding: 4rem 5%;
-        }
-
-        .hero-wrapper {
-            max-width: 1300px;
-            margin: 0 auto;
-            display: flex;
-            flex-wrap: wrap;
-            gap: 4rem;
             width: 100%;
-            align-items: center;
-            justify-content: space-between;
-        }
-
-        .hero-text {
-            flex: 1 1 500px;
-            color: var(--white);
-            animation: fadeInDown 1s ease 0.2s both;
-        }
-
-        .hero-text h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1.2rem;
-            line-height: 1.2;
-        }
-
-        .hero-text h1 span {
-            color: var(--secondary-gold);
-        }
-
-        .hero-text p {
-            font-size: 1.1rem;
-            margin-bottom: 2rem;
-            font-weight: 300;
-            color: #E0E0E0;
-        }
-
-        /* Hero Form Container */
-        .hero-form-container {
-            flex: 0 1 450px;
-            background: rgba(255, 255, 255, 0.95);
-            padding: 2.5rem;
-            border-radius: 12px;
-            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
-            border-top: 5px solid var(--secondary-gold);
-            animation: fadeInDown 1s ease 0.4s both;
-            backdrop-filter: blur(10px);
-        }
-
-        .hero-form-container h3 {
-            color: var(--primary-navy);
-            font-family: 'Montserrat', sans-serif;
-            font-weight: 700;
-            font-size: 1.4rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .hero-form-container p {
-            font-size: 0.85rem;
-            color: var(--text-light);
-            margin-bottom: 1.5rem;
-        }
-
-        .form-group {
-            margin-bottom: 1rem;
-        }
-
-        .form-control {
-            width: 100%;
-            padding: 0.8rem 1rem;
-            border: 1px solid #ccc;
-            border-radius: 6px;
-            font-family: 'Montserrat', sans-serif;
-            font-size: 0.9rem;
-            transition: var(--transition);
-        }
-
-        .form-control:focus {
-            outline: none;
-            border-color: var(--secondary-gold);
-            box-shadow: 0 0 0 2px rgba(197, 160, 89, 0.2);
-        }
-
-        textarea.form-control {
-            resize: vertical;
-            min-height: 80px;
-        }
-
-        .submit-btn {
-            width: 100%;
-            background: var(--primary-navy);
-            color: var(--white);
-            border: none;
-            padding: 1rem;
-            font-size: 1rem;
-            font-weight: 600;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: var(--transition);
-            margin-top: 0.5rem;
-        }
-
-        .submit-btn:hover {
-            background: var(--secondary-gold);
-            transform: translateY(-2px);
-            box-shadow: 0 5px 15px rgba(197, 160, 89, 0.4);
-        }
-
-        /* Section Titles */
-        .section-title {
-            text-align: center;
-            margin-bottom: 4rem;
-        }
-
-        .section-title h2 {
-            font-size: 2.5rem;
-            color: var(--primary-navy);
-            margin-bottom: 1rem;
-        }
-
-        .section-title .divider {
-            height: 3px;
-            width: 80px;
-            background-color: var(--secondary-gold);
-            margin: 0 auto;
-        }
-
-        /* Featured Projects Grid */
-        .project-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 2.5rem;
-        }
-
-        .project-card {
-            background-color: var(--white);
-            border-radius: 12px;
+            height: 100%;
+            margin: 0;
+            padding: 0;
             overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
-            transition: var(--transition);
-            border-bottom: 4px solid transparent;
-            position: relative;
+            background-color: #ffffff;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
         }
 
-        .project-card:hover {
-            transform: translateY(-10px);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
-            border-bottom: 4px solid var(--secondary-gold);
-        }
-
-        .project-img-placeholder {
-            height: 240px;
-            background: linear-gradient(135deg, #2c3e50, #1a252f);
+        .container {
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            margin: 0;
+            padding: 0;
             display: flex;
             align-items: center;
             justify-content: center;
-            color: rgba(255,255,255,0.4);
-            font-family: 'Playfair Display', serif;
-            font-size: 1.5rem;
-            transition: transform 0.5s ease;
-        }
-
-        .project-card:hover .project-img-placeholder {
-            transform: scale(1.05);
-        }
-
-        .project-info {
-            padding: 2rem;
-            background: var(--white);
-            position: relative;
-            z-index: 2;
-        }
-
-        .project-info h3 {
-            font-size: 1.5rem;
-            color: var(--primary-navy);
-            margin-bottom: 0.5rem;
-        }
-
-        .location-tag {
-            display: inline-block;
-            background-color: var(--light-gray);
-            color: var(--secondary-gold);
-            padding: 0.4rem 1rem;
-            border-radius: 20px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            margin-bottom: 1rem;
-            border: 1px solid rgba(197, 160, 89, 0.3);
-        }
-
-        /* New Section: Redevelopment & JV */
-        #expertise {
-            background-color: var(--primary-navy);
-            color: var(--white);
-            padding: 6rem 0;
-            position: relative;
             overflow: hidden;
+            background-color: #ffffff;
         }
 
-        #expertise::before {
-            content: '';
-            position: absolute;
-            top: -50px;
-            right: -50px;
-            width: 300px;
-            height: 300px;
-            background: radial-gradient(circle, rgba(197,160,89,0.1) 0%, transparent 70%);
-            border-radius: 50%;
+        .banner-img {
+            width: 100vw;
+            height: 100vh;
+            height: 100dvh;
+            object-fit: cover;
+            object-position: center;
+            display: block;
+            user-select: none;
+            -webkit-user-drag: none;
+            animation: fadeIn 0.6s cubic-bezier(0.16, 1, 0.3, 1) forwards;
         }
 
-        #expertise .section-title h2 {
-            color: var(--white);
-        }
-
-        .expertise-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-        }
-
-        .expertise-card {
-            background: rgba(255,255,255,0.05);
-            border: 1px solid rgba(255,255,255,0.1);
-            padding: 2.5rem 2rem;
-            border-radius: 12px;
-            text-align: center;
-            transition: var(--transition);
-        }
-
-        .expertise-card:hover {
-            background: rgba(197, 160, 89, 0.1);
-            border-color: var(--secondary-gold);
-            transform: translateY(-5px);
-        }
-
-        .expertise-icon {
-            font-size: 2.5rem;
-            color: var(--secondary-gold);
-            margin-bottom: 1.5rem;
-        }
-
-        .expertise-card h3 {
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.2rem;
-            margin-bottom: 1rem;
-            color: var(--secondary-gold);
-        }
-
-        /* Collaborative Ventures */
-        #collaborative-ventures {
-            background-color: var(--light-gray);
-        }
-
-        .ventures-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 2rem;
-        }
-
-        .venture-card {
-            background: var(--white);
-            border: 1px solid var(--medium-gray);
-            padding: 2rem;
-            border-radius: 12px;
-            text-align: center;
-            transition: var(--transition);
-        }
-
-        .venture-card:hover {
-            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
-            border-color: var(--secondary-gold);
-        }
-
-        .venture-card h3 {
-            color: var(--primary-navy);
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.1rem;
-            margin-bottom: 1rem;
-        }
-
-        .badge {
-            background: var(--light-gray);
-            color: var(--secondary-gold);
-            padding: 0.4rem 1rem;
-            font-size: 0.75rem;
-            font-weight: 700;
-            border-radius: 20px;
-            text-transform: uppercase;
-            border: 1px solid rgba(197, 160, 89, 0.3);
-        }
-
-        /* Upgraded Footer */
-        footer {
-            background-color: #08101A;
-            color: #b3b3b3;
-            padding: 5rem 5% 2rem;
-            border-top: 3px solid var(--secondary-gold);
-        }
-
-        .footer-grid {
-            max-width: 1250px;
-            margin: 0 auto;
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-            gap: 3rem;
-            margin-bottom: 3rem;
-        }
-
-        .footer-col h4 {
-            color: var(--white);
-            font-family: 'Montserrat', sans-serif;
-            font-size: 1.2rem;
-            margin-bottom: 1.5rem;
-            text-transform: uppercase;
-            letter-spacing: 1px;
-            position: relative;
-            padding-bottom: 0.5rem;
-        }
-
-        .footer-col h4::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            bottom: 0;
-            width: 40px;
-            height: 2px;
-            background: var(--secondary-gold);
-        }
-
-        .footer-col ul li {
-            margin-bottom: 0.8rem;
-            transition: var(--transition);
-        }
-
-        .footer-col ul li a:hover {
-            color: var(--secondary-gold);
-            padding-left: 5px;
-        }
-
-        .contact-list li {
-            display: flex;
-            align-items: flex-start;
-            gap: 10px;
-            margin-bottom: 1rem;
-        }
-
-        .contact-list i {
-            color: var(--secondary-gold);
-            margin-top: 4px;
-        }
-
-        .footer-bottom {
-            text-align: center;
-            padding-top: 2rem;
-            border-top: 1px solid rgba(255,255,255,0.1);
-            font-size: 0.85rem;
-        }
-
-        /* Mobile Responsiveness */
-        @media (max-width: 900px) {
-            .hero-wrapper {
-                flex-direction: column;
-                text-align: center;
-                margin-top: 2rem;
+        @media (orientation: portrait) {
+            .banner-img {
+                object-fit: contain;
             }
-            .hero-text h1 { font-size: 2.8rem; }
-            .hero-form-container { width: 100%; }
-            .nav-links { display: none; }
+        }
+
+        /* Screen reader accessible heading for SEO */
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0, 0, 0, 0);
+            white-space: nowrap;
+            border-width: 0;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+
+            to {
+                opacity: 1;
+            }
         }
     </style>
 </head>
+
 <body>
-
-    <!-- Header & Navigation -->
-    <header>
-        <nav>
-            <div class="brand-logo">
-                SWADESH <span>HOUSING</span>
-            </div>
-            <div class="nav-links">
-                <a href="#featured-projects">Premium Projects</a>
-                <a href="#expertise">Our Expertise</a>
-                <a href="#collaborative-ventures">Ventures</a>
-                <a href="#hero" style="color: var(--secondary-gold); border: 1px solid var(--secondary-gold); padding: 0.4rem 1rem; border-radius: 4px;">Partner With Us</a>
-            </div>
-        </nav>
-    </header>
-
-    <main>
-        <!-- Hero Section with Integrated Form -->
-        <section id="hero">
-            <div class="hero-wrapper">
-                
-                <!-- Left: Impactful Text -->
-                <div class="hero-text">
-                    <h1>Building <span>Landmarks.</span><br>Delivering Trust.</h1>
-                    <p>With over 20 years of legacy, Swadesh Housing Projects LLP has transformed the skylines of Mumbai, Vasai, and Nallasopara. From premium residential homes to landmark commercial spaces and society redevelopment.</p>
-                    <div style="display: flex; gap: 2rem; margin-top: 2rem; flex-wrap: wrap;">
-                        <div>
-                            <h3 style="font-size: 2rem; color: var(--secondary-gold); font-family: 'Playfair Display', serif;">5L+</h3>
-                            <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Sq.Ft. Delivered</p>
-                        </div>
-                        <div>
-                            <h3 style="font-size: 2rem; color: var(--secondary-gold); font-family: 'Playfair Display', serif;">1M+</h3>
-                            <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Sq.Ft. Planned</p>
-                        </div>
-                        <div>
-                            <h3 style="font-size: 2rem; color: var(--secondary-gold); font-family: 'Playfair Display', serif;">20+</h3>
-                            <p style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 1px;">Years Legacy</p>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Right: Universal Inquiry Form -->
-                <div class="hero-form-container">
-                    <h3>Connect With Us</h3>
-                    <p>Inquire about properties, joint ventures, or land redevelopment.</p>
-                    <form action="#" method="POST">
-                        <div class="form-group">
-                            <input type="text" class="form-control" placeholder="Your Full Name*" required>
-                        </div>
-                        <div class="form-group" style="display: flex; gap: 10px;">
-                            <input type="tel" class="form-control" placeholder="Phone Number*" required>
-                            <input type="email" class="form-control" placeholder="Email Address">
-                        </div>
-                        <div class="form-group">
-                            <select class="form-control" required>
-                                <option value="" disabled selected>Purpose of Inquiry*</option>
-                                <option value="buy-property">Buying a Property</option>
-                                <option value="joint-venture">Joint Venture / Partnership</option>
-                                <option value="land-sale">Land Sale Proposal</option>
-                                <option value="redevelopment">Society Redevelopment</option>
-                                <option value="other">Other Inquiry</option>
-                            </select>
-                        </div>
-                        <div class="form-group">
-                            <textarea class="form-control" placeholder="Tell us more about your requirement or property details..."></textarea>
-                        </div>
-                        <button type="submit" class="submit-btn">Submit Request</button>
-                    </form>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- Featured Premium Projects (Updated with Nallasopara) -->
-        <section id="featured-projects" class="container reveal">
-            <div class="section-title">
-                <h2>Featured Premium Projects</h2>
-                <div class="divider"></div>
-                <p style="margin-top: 1rem; color: var(--text-light); max-width: 700px; margin-inline: auto;">Discover our finest developments crafted for luxury, connectivity, and modern living across Mumbai's prime locations.</p>
-            </div>
-            
-            <div class="project-grid">
-                <!-- Andheri Projects -->
-                <article class="project-card">
-                    <div class="project-img-placeholder">Tiwari Estate</div>
-                    <div class="project-info">
-                        <span class="location-tag">Andheri (East)</span>
-                        <h3>Tiwari Estate</h3>
-                        <p>Redefining urban living with state-of-the-art amenities and strategic connectivity.</p>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-img-placeholder">Vivan Homes</div>
-                    <div class="project-info">
-                        <span class="location-tag">Andheri (West)</span>
-                        <h3>Vivan Homes</h3>
-                        <p>A symbol of sophisticated design perfectly tailored to contemporary lifestyles.</p>
-                    </div>
-                </article>
-
-                <!-- Malad Project -->
-                <article class="project-card">
-                    <div class="project-img-placeholder">Shiv Sneh</div>
-                    <div class="project-info">
-                        <span class="location-tag">Malad (West)</span>
-                        <h3>Shiv Sneh</h3>
-                        <p>A serene yet connected sanctuary crafted for elite urban residents.</p>
-                    </div>
-                </article>
-
-                <!-- Vasai Projects -->
-                <article class="project-card">
-                    <div class="project-img-placeholder">Veer One</div>
-                    <div class="project-info">
-                        <span class="location-tag">Vasai (East)</span>
-                        <h3>Veer One</h3>
-                        <p>Setting new benchmarks in architectural brilliance and community living.</p>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-img-placeholder">Ayodhya Nagari</div>
-                    <div class="project-info">
-                        <span class="location-tag">Vasai (East)</span>
-                        <h3>Ayodhya Nagari</h3>
-                        <p>A vibrant ecosystem combining robust engineering with a touch of nature.</p>
-                    </div>
-                </article>
-
-                <!-- Nallasopara Premium Integrations -->
-                <article class="project-card">
-                    <div class="project-img-placeholder">Sanskruti Sapphire</div>
-                    <div class="project-info">
-                        <span class="location-tag">Nallasopara (East)</span>
-                        <h3>Sanskruti Sapphire</h3>
-                        <p>Elegant design and unparalleled functionality tailored to modern lifestyles.</p>
-                    </div>
-                </article>
-
-                <article class="project-card">
-                    <div class="project-img-placeholder">Sanskruti Solitaire</div>
-                    <div class="project-info">
-                        <span class="location-tag">Nallasopara (East)</span>
-                        <h3>Sanskruti Solitaire</h3>
-                        <p>An icon of excellence harmonizing luxury, supreme comfort, and practicality.</p>
-                    </div>
-                </article>
-            </div>
-        </section>
-
-        <!-- New Section: The Swadesh Expertise (Redevelopment & JVs) -->
-        <section id="expertise" class="reveal">
-            <div class="container" style="padding: 0;">
-                <div class="section-title">
-                    <h2>Our Distinctive Expertise</h2>
-                    <div class="divider"></div>
-                    <p style="margin-top: 1rem; color: #E0E0E0; max-width: 800px; margin-inline: auto;">Beyond standalone projects, we are Mumbai's trusted partner for complex real estate transformations.</p>
-                </div>
-
-                <div class="expertise-grid">
-                    <div class="expertise-card">
-                        <div class="expertise-icon">🏗️</div>
-                        <h3>Society Redevelopment</h3>
-                        <p style="color: #b3b3b3; font-size: 0.95rem;">Upgrading aging societies into modern luxury landmarks. We guarantee transparent processes, timely rent disbursements, and seamless transitions for all members.</p>
-                    </div>
-                    
-                    <div class="expertise-card">
-                        <div class="expertise-icon">🤝</div>
-                        <h3>Joint Ventures (JV)</h3>
-                        <p style="color: #b3b3b3; font-size: 0.95rem;">Partnering with landowners to unlock the true financial potential of their assets. Our financial stability ensures fast-tracked approvals and zero-delay execution.</p>
-                    </div>
-
-                    <div class="expertise-card">
-                        <div class="expertise-icon">⏳</div>
-                        <h3>Timely Delivery</h3>
-                        <p style="color: #b3b3b3; font-size: 0.95rem;">Our 20-year reputation is built on a zero-compromise policy on delivery timelines, backed by robust engineering and premium materials.</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Collaborative Ventures -->
-        <section id="collaborative-ventures" class="container reveal">
-            <div class="section-title">
-                <h2>Our Collaborative Ventures</h2>
-                <div class="divider"></div>
-            </div>
-
-            <div class="ventures-grid">
-                <div class="venture-card">
-                    <h3>Sanskruti Builder & Developer</h3>
-                    <span class="badge">NAREDCO Member</span>
-                </div>
-                <div class="venture-card">
-                    <h3>Veer Global Infraconstruction</h3>
-                    <span class="badge">BSE Listed</span>
-                </div>
-                <div class="venture-card">
-                    <h3>Navkarmik Landspaces LLP</h3>
-                    <span class="badge">Strategic Partner</span>
-                </div>
-                <div class="venture-card">
-                    <h3>Imprint Estate Pvt. Ltd.</h3>
-                    <span class="badge">Strategic Partner</span>
-                </div>
-            </div>
-        </section>
+    <main class="container">
+        <h1 class="sr-only">Swadesh Housing - An Icon in the Making - Launching Soon - Under Development</h1>
+        <img src="assests/images/underdev-2.png"
+            alt="Swadesh Housing - An Icon in the Making. Launching Soon. Our new website is under development. Prepare to experience a new standard of architectural excellence."
+            class="banner-img" fetchpriority="high" decoding="async">
     </main>
-
-    <!-- Upgraded Footer -->
-    <footer>
-        <div class="footer-grid">
-            
-            <!-- Brand Info -->
-            <div class="footer-col">
-                <div class="brand-logo" style="margin-bottom: 1rem;">
-                    SWADESH <span>HOUSING</span>
-                </div>
-                <p style="line-height: 1.8; margin-bottom: 1.5rem;">Dedicated to building revolutionary spaces, delivering benchmark quality, and forging lifelong trust through transparency.</p>
-            </div>
-
-            <!-- Quick Links -->
-            <div class="footer-col">
-                <h4>Quick Links</h4>
-                <ul>
-                    <li><a href="#featured-projects">Premium Projects</a></li>
-                    <li><a href="#expertise">Redevelopment</a></li>
-                    <li><a href="#hero">Partner With Us</a></li>
-                    <li><a href="#collaborative-ventures">Sister Companies</a></li>
-                </ul>
-            </div>
-
-            <!-- Contact Info Placeholder -->
-            <div class="footer-col">
-                <h4>Contact Us</h4>
-                <ul class="contact-list">
-                    <li>
-                        <i>📞</i>
-                        <span>+91 98765 43210 <br> +91 91234 56789</span>
-                    </li>
-                    <li>
-                        <i>✉️</i>
-                        <span>info@swadeshhousing.com <br> sales@swadeshhousing.com</span>
-                    </li>
-                </ul>
-            </div>
-
-            <!-- Corporate Address (Cited from PDF) -->
-            <div class="footer-col">
-                <h4>Corporate Office</h4>
-                <ul class="contact-list">
-                    <li>
-                        <i>📍</i>
-                        <span>
-                            Block - A, A/4/5. Hari Shankar Joshi Road,<br>
-                            Opp. Netaji Subhash Chandra Bose Maidan,<br>
-                            Maratha colony, Dahisar East,<br>
-                            Mumbai - 400068[cite: 2]
-                        </span>
-                    </li>
-                </ul>
-            </div>
-
-        </div>
-
-        <div class="footer-bottom">
-            <p>&copy; 2026 Swadesh Housing Projects LLP. All Rights Reserved. | Designed for Excellence</p>
-        </div>
-    </footer>
-
-    <!-- Simple Scroll Animation Script -->
-    <script>
-        document.addEventListener("DOMContentLoaded", function() {
-            const reveals = document.querySelectorAll(".reveal");
-
-            const revealOnScroll = () => {
-                const windowHeight = window.innerHeight;
-                const elementVisible = 100;
-
-                reveals.forEach((reveal) => {
-                    const elementTop = reveal.getBoundingClientRect().top;
-                    if (elementTop < windowHeight - elementVisible) {
-                        reveal.classList.add("active");
-                    }
-                });
-            };
-
-            window.addEventListener("scroll", revealOnScroll);
-            revealOnScroll(); // Trigger once on load
-        });
-    </script>
 </body>
+
 </html>

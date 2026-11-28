@@ -1,0 +1,15 @@
+# Demo projects
+demo1
+demo1/
+demo2
+demo2/
+
+# Test files
+index-test.html
+
+# Version control and system files
+.git
+.git/
+.gitignore
+.DS_Store
+Thumbs.db
